@@ -1,2 +1,6 @@
+# General Idea of Mobile App
+Gula Apong farmers enter data about their production, namely: how much they produce (should be entered on daily basis), how much trees they have, the price they ask for it (should be done on daily basis), the people they sell it to. 
+The location of their farm should be tracked.
+
 # Possible Features for Mobile App
-* 
+*
