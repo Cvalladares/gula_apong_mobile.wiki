@@ -8,11 +8,11 @@ The app should show them what an appropriate price is for the current amount of 
     * number of trees
     * location of farm/trees (tracked). Are their trees scattered?????
     * price they sell for
-** regular customers
-** amount of juice they collected
-** date (tracked)
-** (weather, temperature?)
-** (tide???)
+    * regular customers
+    * amount of juice they collected
+    * date (tracked)
+    * (weather, temperature?)
+    * (tide???)
 
 * User can edit data in database
 * User can see data of others 
