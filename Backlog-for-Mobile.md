@@ -25,4 +25,6 @@ The app should show them what an appropriate price is for the current amount of 
 * should we provide a text that explains what the app does and why?
 * should we ask about the amount of trees that are harvested as well? (next to the total amount of trees they have)
 
+# Challenges
+* How do we authenticate users while they are offline?  If the user registers offline, there may be conflicts.  If the user is offline, how do we know he is logged in properly
 
