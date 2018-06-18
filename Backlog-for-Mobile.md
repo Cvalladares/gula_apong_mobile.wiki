@@ -19,3 +19,10 @@ The app should show them what an appropriate price is for the current amount of 
 * Data should be presented as graphs so that users can understand easily
 * User can register and log in
 * Authentication/Security: users can't edit other users' data
+
+# Considerations user interface:
+* amount of trees: provide a range (between 100-150 trees) or let them type their number of trees?
+* should we provide a text that explains what the app does and why?
+* should we ask about the amount of trees that are harvested as well? (next to the total amount of trees they have)
+
+
