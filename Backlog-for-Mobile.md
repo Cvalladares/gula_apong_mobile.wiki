@@ -28,7 +28,8 @@ The app should show them what an appropriate price is for the current amount of 
 * Who provide these incentives? If the government wants data, will they pay for it?
 * If we provide market prices, how do we know the farmers will use it?
 * How will the app help farmers cooperate?
-* Will farmer expand their business (local or international)?
+* Our app will not remove the middlemen, will it? 
+* Farmers won't expand their production, only the price right? New farmers will be contracted in order to increase total production of the country. 
 * Is our app easy enough to understand and extend after we go back to Holland?
 * How do we authenticate users while they are offline?  If the user registers offline, there may be conflicts.  If the user is offline, how do we know he is logged in properly
 
