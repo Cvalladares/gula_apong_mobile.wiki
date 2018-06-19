@@ -21,7 +21,7 @@ The app should show them what an appropriate price is for the current amount of 
 * Authentication/Security: users can't edit other users' data
 
 
-# Q/A
+# Questions
 * Should app be offline?
 * Should app be mobile?
 * Is farmer willing to provide their data? Do incentives exist?
