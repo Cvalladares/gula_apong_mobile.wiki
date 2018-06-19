@@ -26,10 +26,12 @@ The app should show them what an appropriate price is for the current amount of 
 * should we ask about the amount of trees that are harvested as well? (next to the total amount of trees they have)
 
 # Challenges
-* How do we authenticate users while they are offline?  If the user registers offline, there may be conflicts.  If the user is offline, how do we know he is logged in properly
-*Will farmer want to give their gula apong info? Do incentive exist?  Who provide these incentives? If the govt wants data, will they pay for it?
+* Should app be offline?
+* Should app be mobile?
+* Is farmer willing to provide their data? Do incentives exist?
+* Who provide these incentives? If the government wants data, will they pay for it?
 * If we provide market prices, how do we know the farmers will use it?
 * How will the app help farmers cooperate?
 * Will farmer expand their business (local or international)?
 * Is our app easy enough to understand and extend after we go back to Holland?
-
+* How do we authenticate users while they are offline?  If the user registers offline, there may be conflicts.  If the user is offline, how do we know he is logged in properly
